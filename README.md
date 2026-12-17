@@ -10,11 +10,15 @@ the 2025 hourly bike availability and weather data for Dublin.
 
 \## Method
 
-For each hour, I selected the first available reading from each bike
+For each hour, I calculated the average number of available bikes at 
 
-station and added the station counts together. I then joined the hourly
+each station using all its readings during that hour. I then added the 
 
-bike totals with weather observations from Dublin Airport.
+station averages together to get the hourly total for the Dublin Bikes 
+
+network. Finally, I matched each hourly total with the weather 
+
+observations from Dublin Airport for the same hour.
 
 
 
