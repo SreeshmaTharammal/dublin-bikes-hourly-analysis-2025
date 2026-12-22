@@ -1,4 +1,4 @@
-hour,total_available_bikes,stations_reporting
+timestamp,total_available_bikes,stations_reporting
 2025-01-01 00:00:00,1393,114
 2025-01-01 01:00:00,1396,114
 2025-01-01 02:00:00,1397,114
